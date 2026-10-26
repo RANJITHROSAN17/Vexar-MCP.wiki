@@ -3,7 +3,7 @@
 > Cross-language static-analysis engine for Model Context Protocol (MCP) servers. Scans `Python`, `TypeScript`, and `JSON` tool manifests for security, performance, and correctness issues — with **zero execution** of target code.
 
 <p align="center">
-  <img src="images/wiki_badges.png" width="520" alt="A+ Scorecard" />
+  <img src="https://github.com/RANJITHROSAN17/mcp-doctor/raw/main/assets/wiki_badges.png" width="520" alt="A+ Scorecard" />
 </p>
 
 ---
@@ -31,7 +31,7 @@ python -m mcp_doctor examples/clean_server.py   # Expected: A+ (100)
 ## Architecture (Visual)
 
 <p align="center">
-  <img src="images/wiki_architecture.png" width="720" alt="Loader Architecture Flow" />
+  <img src="https://github.com/RANJITHROSAN17/mcp-doctor/raw/main/assets/wiki_architecture.png" width="720" alt="Loader Architecture Flow" />
 </p>
 
 | Source | Loader | Output |
@@ -52,7 +52,7 @@ python -m mcp_doctor examples/clean_server.py   # Expected: A+ (100)
 ## TypeScript Loader (`#6`) — Best Standard
 
 <p align="center">
-  <img src="images/wiki_fixtures.png" width="720" alt="Clean vs Vulnerable Fixtures" />
+  <img src="https://github.com/RANJITHROSAN17/mcp-doctor/raw/main/assets/wiki_fixtures.png" width="720" alt="Clean vs Vulnerable Fixtures" />
 </p>
 
 ### Deliverables
@@ -95,7 +95,7 @@ python -m mcp_doctor examples/clean_server.py   # Expected: A+ (100)
 ## Safe-by-Design Illustration
 
 <p align="center">
-  <img src="images/wiki_safe_design.png" width="560" alt="Safe Design Shield" />
+  <img src="https://github.com/RANJITHROSAN17/mcp-doctor/raw/main/assets/wiki_safe_design.png" width="560" alt="Safe Design Shield" />
 </p>
 
 > **Rule:** Only upgrade what is needed; never over-build existing surfaces; no unnecessary rebuilds.
